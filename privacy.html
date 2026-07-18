@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Meta Bulk Uploader</title>
+  <meta name="description" content="Privacy Policy for the Meta Bulk Uploader application.">
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="./index.html">
+      <img src="./assets/logo.svg" alt="" aria-hidden="true">
+      Meta Bulk Uploader
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html" aria-current="page">Privacy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <h1>Privacy Policy</h1>
+  <p class="updated"><strong>Application:</strong> Meta Bulk Uploader · <strong>Last updated:</strong> July 18, 2026</p>
+
+  <p class="disclaimer">
+    This document describes, in plain language, how the Meta Bulk Uploader application
+    handles data. It is provided for transparency and is not legal advice. If you need
+    legal certainty for your specific situation, consult a qualified professional.
+  </p>
+
+  <h2>1. Who operates the application</h2>
+  <p>
+    The application is operated by <strong>Vojtěch Novotný</strong>
+    (&ldquo;the operator&rdquo;). For any questions about this policy, contact
+    <a href="mailto:metabulkuploader@gmail.com">metabulkuploader@gmail.com</a>.
+  </p>
+
+  <h2>2. What the application is</h2>
+  <p>
+    Meta Bulk Uploader is a local-first tool for creating Meta (Facebook / Instagram)
+    ads in bulk. It runs on the user's own computer and communicates with the
+    <strong>Meta Marketing API</strong> (part of the Meta Graph API) to read advertising
+    structures and create advertising objects in ad accounts the user is authorized to manage.
+  </p>
+
+  <h2>3. Access token</h2>
+  <ul>
+    <li>To use the application, the user provides a <strong>Meta System User access token</strong> generated in their own Meta Business Manager.</li>
+    <li>The token is used <strong>only to communicate with the Meta API</strong> on the user's behalf.</li>
+    <li>The token and application settings may be <strong>stored locally on the user's device</strong>.</li>
+    <li>On macOS, the token can be stored in the operating system's <strong>Keychain</strong>.</li>
+    <li>If secure storage is unavailable or fails, the application may fall back to storing the token in its <strong>local database</strong> on the same device.</li>
+  </ul>
+
+  <h2>4. Data the application stores locally</h2>
+  <p>The application stores working data in a local database and local folders on the user's device. This may include, for example:</p>
+  <ul>
+    <li>Business Manager identifiers,</li>
+    <li>ad account identifiers and names,</li>
+    <li>campaign and ad set identifiers and names,</li>
+    <li>Facebook Page and Instagram account identifiers and names,</li>
+    <li>upload history and batch results, including error logs,</li>
+    <li>creative files and creative metadata (file names, ad names, ad copy, URLs, UTM parameters).</li>
+  </ul>
+
+  <h2>5. What the application does not do</h2>
+  <ul>
+    <li>The application <strong>does not sell personal data</strong>.</li>
+    <li>The application is intentionally designed <strong>without an external backend operated by the operator</strong> — it does not send the user's data to the operator's servers.</li>
+    <li>The application does not display third-party advertising and does not use third-party analytics.</li>
+  </ul>
+
+  <h2>6. Communication with Meta</h2>
+  <ul>
+    <li>All communication with Meta happens through the <strong>Meta Graph API</strong> over encrypted connections.</li>
+    <li>Data sent to Meta (such as uploaded creatives, ad copy and configuration of created ads) is <strong>processed by Meta under Meta's own terms and data policies</strong>, which the operator does not control.</li>
+    <li>The user is responsible for managing access, roles and permissions in their Meta Business Manager, including which assets the System User token can reach.</li>
+  </ul>
+
+  <h2>7. Data deletion</h2>
+  <ul>
+    <li><strong>Local data:</strong> to remove data stored by the application, delete the application's local database file and its local upload folders on your device. You may also delete individual profiles, batches and creatives from within the application.</li>
+    <li><strong>Token:</strong> to revoke the application's access to Meta, revoke or regenerate the System User token, or remove the relevant permissions and asset assignments, in <strong>Meta Business Settings → System Users</strong>. On macOS you can additionally remove the stored token from the Keychain.</li>
+    <li><strong>Data at Meta:</strong> objects created in your ad account (ads, creatives, uploaded media) live in your Meta ad account and are managed through Meta's own tools, subject to Meta's terms.</li>
+  </ul>
+
+  <h2>8. Security limitations</h2>
+  <p>
+    The application uses reasonable measures appropriate for a local, single-user tool —
+    such as storing the token in the system Keychain where available, keeping data on the
+    local device and restricting its local API to same-origin requests. No software can
+    guarantee absolute security. The overall security of the setup also depends on the
+    security of the user's own device (for example disk encryption, OS updates and who
+    has access to the machine), which is outside the application's control.
+  </p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>
+    This policy may be updated from time to time, for example when the application's
+    functionality changes. The current version is always published at this address,
+    with the &ldquo;Last updated&rdquo; date shown at the top.
+  </p>
+
+  <h2>10. Contact</h2>
+  <p>
+    Questions about privacy, data deletion, access tokens or application use:
+    <a href="mailto:metabulkuploader@gmail.com">metabulkuploader@gmail.com</a>.
+  </p>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <span>Meta Bulk Uploader</span>
+    <nav aria-label="Footer navigation">
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+    <span>Meta, Facebook and Instagram are trademarks of their respective owners. This site does not imply any affiliation with or endorsement by Meta.</span>
+  </div>
+</footer>
+
+</body>
+</html>

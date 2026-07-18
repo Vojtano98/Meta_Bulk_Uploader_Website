@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meta Bulk Uploader — bulk ad creation for Meta advertising</title>
+  <meta name="description" content="A local-first application for efficiently creating Meta ads from multiple image and video creatives.">
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="./index.html">
+      <img src="./assets/logo.svg" alt="" aria-hidden="true">
+      Meta Bulk Uploader
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html" aria-current="page">Home</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <img class="logo" src="./assets/logo.svg" alt="Meta Bulk Uploader logo">
+    <h1>Meta Bulk Uploader</h1>
+    <p class="tagline">A local-first application for efficiently creating Meta ads from multiple image and video creatives.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="./contact.html">Contact</a>
+      <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+    </div>
+    <p class="notice">This application is intended for authorized users managing Meta advertising accounts they have permission to access.</p>
+  </div>
+
+  <section id="what-it-does">
+    <h2>What the application does</h2>
+    <p>
+      Meta Bulk Uploader turns a folder of ad creatives into ready-to-review Meta ads.
+      Instead of creating each ad by hand in Ads Manager, you select a batch of images or
+      videos, fill in the ad copy once, choose the target campaign and ad sets, and the
+      application creates the corresponding ads through the Meta Marketing API. Ads are
+      created in a paused state by default, so nothing goes live until you review and
+      activate it in Ads Manager.
+    </p>
+  </section>
+
+  <section id="features">
+    <h2>Key features</h2>
+    <ul class="card-grid">
+      <li>Bulk creation of Meta ads</li>
+      <li>Support for image and video creatives</li>
+      <li>Multi-client profiles</li>
+      <li>Creative library with folders</li>
+      <li>Campaign and ad set selection — including multiple ad sets per creative</li>
+      <li>Facebook Page and Instagram account selection</li>
+      <li>Ads created as paused by default</li>
+      <li>Local SQLite storage</li>
+      <li>Meta System User access token support</li>
+    </ul>
+  </section>
+
+  <section id="data">
+    <h2>How data is handled</h2>
+    <p>
+      The application is local-first: it runs on the user's own computer. Configuration,
+      upload history and creative metadata are stored in a local SQLite database file on
+      the same machine. Uploaded creative files are stored in a local folder. The
+      application is intentionally designed without an external backend operated by the
+      application provider — data the application stores stays on the device it runs on,
+      apart from the communication with Meta described below.
+    </p>
+  </section>
+
+  <section id="security">
+    <h2>Security and local storage</h2>
+    <p>
+      Access to the Meta Marketing API is authorized with a Meta System User access token
+      that the user provides. On macOS the token can be stored in the operating system's
+      Keychain; if secure storage is unavailable, the application can fall back to the
+      local database. The token is used only to communicate with the Meta API. Users can
+      revoke or rotate the token at any time in Meta Business Settings, and can delete
+      local data by removing the application's local database and upload folders.
+    </p>
+  </section>
+
+  <section id="meta-api">
+    <h2>Meta Marketing API usage</h2>
+    <p>
+      The application communicates with the Meta Graph API (Marketing API) to read
+      advertising structures the token has access to — such as Business Manager assets,
+      ad accounts, campaigns, ad sets, Facebook Pages and Instagram accounts — and to
+      create advertising objects: uploaded images and videos, ad creatives, ads and,
+      when requested, ad sets. It creates real objects in the selected ad account, which
+      is why every launch should be reviewed before ads are activated. This application
+      is an independent tool and is not a product of Meta Platforms, Inc.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      For questions about privacy, data deletion, access tokens or application use, see
+      the <a href="./contact.html">contact page</a>.
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="inner">
+    <span>Meta Bulk Uploader</span>
+    <nav aria-label="Footer navigation">
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+    <span>Meta, Facebook and Instagram are trademarks of their respective owners. This site does not imply any affiliation with or endorsement by Meta.</span>
+  </div>
+</footer>
+
+</body>
+</html>
